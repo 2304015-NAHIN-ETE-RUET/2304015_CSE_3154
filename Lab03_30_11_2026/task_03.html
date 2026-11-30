@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hall Allocation System - RUET</title>
+
+    <style>
+    fieldset {
+        background-color: lightgrey;
+        padding: 15px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    legend {
+        border-radius: 15px;
+        padding: 12px;
+        background-color: lightblue;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="email"],
+    input[type="password"],
+    select,
+    textarea {
+        width: 300px;
+        padding: 8px;
+        box-sizing: border-box;
+        border-radius: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+    <h1 align="center">Hall Allocation Application Form</h1>
+
+    <h2 align="center">
+        Rajshahi University of Engineering & Technology (RUET)
+    </h2>
+
+    <h3 align="center">Student Hall Allocation System</h3>
+
+    <hr>
+
+    <form action="#" method="post">
+
+        <!-- 1. STUDENT INFORMATION -->
+
+        <fieldset>
+            <legend><strong>1. Student Information</strong></legend>
+
+            <p>
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+            </p>
+
+            <p>
+                <label for="roll">Roll Number:</label><br>
+                <input type="text" id="roll" name="roll"
+                       placeholder="Enter your roll number" required>
+            </p>
+
+            <p>
+                Gender:<br>
+
+                <input type="radio" id="male" name="gender"
+                       value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender"
+                       value="Female">
+                <label for="female">Female</label>
+            </p>
+
+            <!-- <p>
+                <label for="religion">Religion:</label><br>
+
+                <select id="religion" name="religion" required>
+                    <option value="">-- Select Religion --</option>
+                    <option value="Islam">Islam</option>
+                    <option value="Hinduism">Hinduism</option>
+                    <option value="Buddhism">Buddhism</option>
+                    <option value="Christianity">Christianity</option>
+                    <option value="Other">Other</option>
+                </select>
+            </p> -->
+
+            <p>
+                <label for="session">Academic Session:</label><br>
+                <input type="text" id="session" name="session"
+                       placeholder="Example: 2023-2024" required>
+            </p>
+
+            <p>
+                <label for="registration">Registration Number:</label><br>
+                <input type="text" id="registration" name="registration"
+                       placeholder="Enter registration number" required>
+            </p>
+
+            <p>
+                <label for="department">Department:</label><br>
+
+                <select id="department" name="department" required>
+                    <option value="">-- Select Department --</option>
+                    <option value="ETE">ETE</option>
+                    <option value="CSE">CSE</option>
+                    <option value="EEE">EEE</option>
+                    <option value="CE">CE</option>
+                    <option value="ME">ME</option>
+                    <option value="IPE">IPE</option>
+                    <option value="GCE">GCE</option>
+                    <option value="MTE">MTE</option>
+                    <option value="BECM">BECM</option>
+                </select>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- 2. PERMANENT ADDRESS -->
+
+        <fieldset>
+            <legend><strong>2. Permanent Address</strong></legend>
+
+            <p>
+                <label for="village">Village / House / Road:</label><br>
+                <input type="text" id="village" name="village"
+                       placeholder="Enter village or house address" required>
+            </p>
+
+            <p>
+                <label for="post">Post Office:</label><br>
+                <input type="text" id="post" name="post"
+                       placeholder="Enter post office" required>
+            </p>
+
+            <p>
+                <label for="upazila">Upazila / Thana:</label><br>
+                <input type="text" id="upazila" name="upazila"
+                       placeholder="Enter upazila or thana" required>
+            </p>
+
+            <p>
+                <label for="district">District:</label><br>
+                <input type="text" id="district" name="district"
+                       placeholder="Enter district" required>
+            </p>
+
+            <p>
+                <label for="division">Division:</label><br>
+
+                <select id="division" name="division" required>
+                    <option value="">-- Select Division --</option>
+                    <option value="Dhaka">Dhaka</option>
+                    <option value="Chattogram">Chattogram</option>
+                    <option value="Rajshahi">Rajshahi</option>
+                    <option value="Khulna">Khulna</option>
+                    <option value="Barishal">Barishal</option>
+                    <option value="Sylhet">Sylhet</option>
+                    <option value="Rangpur">Rangpur</option>
+                    <option value="Mymensingh">Mymensingh</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="country">Country:</label><br>
+                <input type="text" id="country" name="country"
+                       value="Bangladesh" required>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- 3. HALL PREFERENCE -->
+
+        <fieldset>
+            <legend><strong>3. Hall Preference</strong></legend>
+
+            <p>
+                Select your preferred residential hall:
+            </p>
+
+            <p>
+                <label for="hall">Preferred Hall:</label><br>
+
+                <select id="hall" name="hall" required>
+                    <option value="">-- Select Your Preferred Hall --</option>
+
+                    <optgroup label="Male Halls">
+                        <option value="Shahid Lt. Selim Hall">
+                            Shahid Lt. Selim Hall
+                        </option>
+                        <option value="Shahid President Ziaur Rahman Hall">
+                            Shahid President Ziaur Rahman Hall
+                        </option>
+                        <option value="Shahid Shahidul Islam Hall">
+                            Shahid Shahidul Islam Hall
+                        </option>
+                    </optgroup>
+
+                    <optgroup label="Female Halls">
+                        <option value="Begum Rokeya Hall">
+                            Begum Rokeya Hall
+                        </option>
+                        <option value="Deshratna Sheikh Hasina Hall">
+                            Deshratna Sheikh Hasina Hall
+                        </option>
+                    </optgroup>
+                </select>
+            </p>
+
+            <p>
+                <label for="reason">Why do you need hall accommodation?</label><br>
+
+                <textarea id="reason" name="reason"
+                          rows="5" cols="40"
+                          placeholder="Write your reason here..."
+                          required></textarea>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- 4. ACADEMIC RESULT -->
+
+        <fieldset>
+            <legend><strong>4. Academic Results</strong></legend>
+
+            <p>
+                <label for="ssc">SSC GPA:</label><br>
+                <input type="number" id="ssc" name="ssc"
+                       min="0" max="5" step="0.01"
+                       placeholder="Example: 5.00" required>
+            </p>
+
+            <p>
+                <label for="hsc">HSC GPA:</label><br>
+                <input type="number" id="hsc" name="hsc"
+                       min="0" max="5" step="0.01"
+                       placeholder="Example: 5.00" required>
+            </p>
+
+            <p>
+                <label for="cgpa">Current University CGPA:</label><br>
+                <input type="number" id="cgpa" name="cgpa"
+                       min="0" max="4" step="0.01"
+                       placeholder="Example: 3.75" required>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- DECLARATION -->
+
+        <fieldset>
+            <legend><strong>Declaration</strong></legend>
+
+            <p>
+                <input type="checkbox" id="declaration"
+                       name="declaration" value="Agreed" required>
+
+                <label for="declaration">
+                    I hereby declare that all the information
+                    provided above is true and correct to the
+                    best of my knowledge.
+                </label>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <!-- SUBMISSION BUTTONS -->
+
+        <p align="center">
+            <input type="submit" value="Submit Application">
+            <input type="reset" value="Clear Form">
+        </p>
+
+    </form>
+
+    <hr>
+
+    <footer>
+        <p align="center">
+            &copy; 2026 RUET Hall Allocation System
+        </p>
+    </footer>
+
+</body>
+</html>

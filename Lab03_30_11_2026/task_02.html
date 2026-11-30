@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semester Course Registration Form</title>
+</head>
+<body>
+
+    <h1 align="center">Course Registration Form</h1>
+    <h2 align="center">Rajshahi University of Engineering & Technology</h2>
+    <h3 align="center">Department of Electronics and Telecommunication Engineering</h3>
+
+    <hr>
+
+    <form action="#" method="post">
+
+        <fieldset style="background-color: rgb(31, 119, 163); border-radius: 10px; padding: 20px;">
+            <legend style="background-color: rgb(214, 206, 206); padding: 10px; border-radius: 10px;"><strong> Student Information: </strong></legend>
+
+            <p>
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required
+                       style="width: 98%; height: 30px; border-radius: 10px;">
+            </p>
+
+            <p>
+                <label for="roll">Roll Number:</label><br>
+                <input type="text" id="roll" name="roll"
+                       placeholder="Enter your roll number" required
+                       style="width: 98%; height: 30px; border-radius: 10px;">
+            </p>
+
+            <p>
+                <label for="session">Session:</label><br>
+                <input type="text" id="session" name="session"
+                       placeholder="Example: 2023-2024" required
+                       style="width: 98%; height:30px; border-radius: 10px;">
+            </p>
+
+            <p>
+                <label for="registration">Registration Number:</label><br>
+                <input type="text" id="registration" name="registration"
+                       placeholder="Enter your registration number" required
+                       style="width: 98%; height:30px; border-radius: 10px;">
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset style="background-color: rgb(163, 134, 31); border-radius: 10px; padding: 20px;">
+            <legend style="background-color: rgb(214, 206, 206); padding: 10px; border-radius: 10px;"><strong>Course Selection</strong></legend>
+
+            <p>
+                <strong style="font-size: larger;">Select the courses you want to register for:</strong>
+            </p>
+
+            <input type="checkbox" id="ete3111" name="courses[]" value="ETE 3111">
+            <label for="ete3111">ETE 3111</label>
+            <br><br>
+
+            <input type="checkbox" id="ete3112" name="courses[]" value="ETE 3112">
+            <label for="ete3112">ETE 3112</label>
+            <br><br>
+
+            <input type="checkbox" id="ete3113" name="courses[]" value="ETE 3113">
+            <label for="ete3113">ETE 3113</label>
+            <br><br>
+
+            <input type="checkbox" id="ete3114" name="courses[]" value="ETE 3114">
+            <label for="ete3114">ETE 3114</label>
+            <br><br>
+
+            <input type="checkbox" id="cse3153" name="courses[]" value="CSE 3153">
+            <label for="cse3153">CSE 3153</label>
+            <br><br>
+
+            <input type="checkbox" id="eee3153" name="courses[]" value="EEE 3153">
+            <label for="eee3153">EEE 3153</label>
+            <br><br>
+
+            <input type="checkbox" id="eee3154" name="courses[]" value="EEE 3154">
+            <label for="eee3154">EEE 3154</label>
+            <br><br>
+
+            <input type="checkbox" id="ete3115" name="courses[]" value="ETE 3115">
+            <label for="ete3115">ETE 3115</label>
+            <br><br>
+
+            <input type="checkbox" id="ete3116" name="courses[]" value="ETE 3116">
+            <label for="ete3116">ETE 3116</label>
+            <br><br>
+
+            <input type="checkbox" id="ete3117" name="courses[]" value="ETE 3117">
+            <label for="ete3117">ETE 3117</label>
+            <br><br>
+
+            <input type="checkbox" id="ete3118" name="courses[]" value="ETE 3118">
+            <label for="ete3118">ETE 3118</label>
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit Registration" style="border-radius: 10px; width: 150px; height: 25px; background-color: blueviolet; color: white;">
+        <input type="reset" value="Clear Form" style="border-radius: 10px; width: 100px; height: 25px; background-color: blueviolet; color: white;">
+
+    </form>
+
+    <hr>
+
+    <footer>
+        <p align="center">
+            &copy; 2026 Md Safayet Muntasir Nahin
+        </p>
+    </footer>
+
+</body>
+</html>
