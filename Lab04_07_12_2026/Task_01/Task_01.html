@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1 style="display: block; text-align: center; font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; font-size: 50px">Department of ETE</h1>
+        <nav style="display: flex; justify-content: space-evenly; background-color: #f0f0f0; padding: 10px; font-size: 20px;">
+            <a href="#home" class="ref" style="background-color: rgb(235, 235, 81); padding: 10px 40px; border-radius: 10px;">Homepage</a>
+            <a href="#news" class="ref" style="background-color: rgb(235, 120, 81); padding: 10px 40px; border-radius: 10px;">Department News</a>
+            <a href="#notices" class="ref" style="background-color: rgb(112, 235, 81); padding: 10px 40px; border-radius: 10px;">Notices</a>
+            <a href="#lab" class="ref" style="background-color: rgb(81, 235, 225); padding: 10px 40px; border-radius: 10px;">Our Laboratories</a>
+            <a href="#papers" class="ref" style="background-color: rgb(176, 142, 208); padding: 10px 40px; border-radius: 10px;">Research Papers</a>
+        </nav>
+    </header>
+
+    <div style="display: flex; flex-direction: row; gap: 20px; align-items: flex-start;">
+
+    <!-- ASIDE SECTION -->
+    <aside style="
+        background-color: sandybrown;
+        padding: 20px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        width: 30vw;
+        height: 193vh;
+        align-items: center;
+        box-sizing: border-box;
+        margin-top: 10px;
+    ">
+
+        <fieldset style="background-color: rgb(190, 175, 240); border-radius: 10px; padding: 20px; width: 90%;">
+            <legend style="background-color: bisque; padding: 10px; border-radius: 10px; text-align: center; font-size: 30px;">Upcoming Events</legend>
+
+            <ul>
+                <li style="font-size: 25px;">Convocation on 1st January!!</li>
+                <li style="font-size: 25px;">Result of ETE 23 series on Friday</li>
+            </ul>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="background-color: rgb(190, 175, 240); border-radius: 10px; padding: 20px; width: 90%;">
+            <legend style="background-color: bisque; padding: 10px; border-radius: 10px; text-align: center; font-size: 30px;">FAQ</legend>
+
+            <ul>
+                <li style="font-size: 25px;">How to get chance in ETE???
+                    <details>
+                        <summary>Click here</summary>
+                        You need to appear in RUET admission exam.
+                    </details>
+                </li>
+
+                <li style="font-size: 25px;">Why is this department so cool??
+                    <details>
+                        <summary>Click here</summary>
+                        Still haven't been discovered.
+                    </details>
+                </li>
+            </ul>
+        </fieldset>
+
+        <br>
+
+        <fieldset id="notices" style="
+        background-color: rgb(190, 175, 240);
+        border-radius: 10px;
+        padding: 20px;
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 90px;
+    ">
+
+        <legend style="
+            background-color: bisque;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 30px;
+        ">Notices</legend>
+
+        <h3>Important Notices & Circulars</h3>
+
+        <ul>
+            <li style="font-size: 20px;">
+                <strong>07 December 2026:</strong>
+                <p style="text-align: justify;">
+                    Students are requested to check their academic
+                    schedules and follow the updated class routine.
+                </p>
+            </li>
+
+            <li style="font-size: 20px;">
+                <strong>05 December 2026:</strong>
+                <p style="text-align: justify;">
+                    All students must complete their semester
+                    registration within the announced deadline.
+                </p>
+            </li>
+
+            <li style="font-size: 20px;">
+                <strong>01 December 2026:</strong>
+                <p style="text-align: justify;">
+                    Students are informed that the upcoming
+                    departmental seminar will be held soon.
+                </p>
+            </li>
+        </ul>
+
+    </fieldset>
+
+    <fieldset id="lab" style="
+        background-color: rgb(190, 175, 240);
+        border-radius: 10px;
+        padding: 20px;
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 90px;
+    ">
+         <legend style="
+        background-color: bisque;
+        padding: 10px;
+        border-radius: 10px;
+        text-align: center;
+        font-size: 25px;
+    ">Our Laboratories</legend>
+
+    <figure>
+        <img src="electronics_lab.jpg" alt="Electronics Laboratory"
+             style="width: 100%; border-radius: 10px;">
+        <figcaption style="text-align: center; font-size: 18px;">
+            Electronics Laboratory
+        </figcaption>
+    </figure>
+
+    <figure>
+        <img src="communication_lab.jpg" alt="Communication Laboratory"
+             style="width: 100%; border-radius: 10px;">
+        <figcaption style="text-align: center; font-size: 18px;">
+            Communication Laboratory
+        </figcaption>
+    </figure>
+
+    <figure>
+        <img src="dsp_lab.jpg" alt="Digital Signal Processing Laboratory"
+             style="width: 100%; border-radius: 10px;">
+        <figcaption style="text-align: center; font-size: 18px;">
+            Digital Signal Processing Laboratory
+        </figcaption>
+    </figure>
+    </fieldset>
+
+    </aside>
+
+
+    <!-- HOME SECTION -->
+    <section id="home">
+
+        <fieldset style="
+            display: flex;
+            flex-direction: column;
+            width: 63vw;
+            height: 69vh;
+            padding: 20px;
+            border-radius: 20px;
+            background-color: lightblue;
+            font-size: 20px;
+            box-sizing: border-box;
+            margin-top: 10px;
+        ">
+
+            <legend style="background-color: rgb(187, 240, 222); padding: 10px 40px; border-radius: 10px; text-align: center; font-size: 30px;">Home</legend>
+
+            <h2 style="text-align: center;">Welcome to ETE Website!</h2>
+
+            <p style="text-align: justify;">
+                The Department of Electronics and Telecommunication Engineering (ETE) is one of the leading engineering departments at Rajshahi University of Engineering & Technology (RUET), one of Bangladesh’s top public engineering institutions. Committed to academic excellence and cutting-edge research, the department equips students with deep expertise in telecommunication networks, digital signal processing, RF and microwave engineering, photonics, IoT, and microelectronics.
+
+                Supported by modern laboratories, dedicated faculty members, and an active student community, ETE RUET fosters an environment of critical thinking, research, and industry collaboration—preparing future engineers and researchers to solve complex real-world challenges in the rapidly evolving digital landscape.
+            </p>
+
+            <p>
+                Use the navigation bar to explore different
+                sections of this website.
+            </p>
+
+        </fieldset>
+        
+        <br>
+
+        <fieldset id="news" style="
+        display: flex;
+        flex-direction: column;
+        width: 60vw;
+        min-height: 60vh;
+        padding: 20px;
+        border-radius: 20px;
+        background-color: lightblue;
+        font-size: 20px;
+    ">
+
+        <legend style="
+            background-color: bisque;
+            padding: 10px 30px;
+            border-radius: 10px;
+            font-size: 30px;
+            text-align: center;
+        ">Departmental News</legend>
+
+        <h2>Latest News & Announcements</h2>
+
+        <ul>
+            <li>
+                <strong>07 December 2026:</strong>
+                <p style="text-align: justify;">
+                    The Department of Electronics and Telecommunication
+                    Engineering (ETE) announces the upcoming departmental
+                    seminar on recent advancements in communication technology.
+                    All students are encouraged to participate.
+                </p>
+            </li>
+
+            <li>
+                <strong>05 December 2026:</strong>
+                <p style="text-align: justify;">
+                    The registration process for the upcoming semester
+                    has officially started. Students are requested to
+                    complete their course registration within the
+                    designated deadline.
+                </p>
+            </li>
+
+            <li>
+                <strong>01 December 2026:</strong>
+                <p style="text-align: justify;">
+                    A technical workshop on Artificial Intelligence
+                    and Machine Learning will be organized by the
+                    department. Interested students can contact their
+                    respective class representatives.
+                </p>
+            </li>
+
+            <li>
+                <strong>25 November 2026:</strong>
+                <p style="text-align: justify;">
+                    The departmental programming competition has been
+                    announced. Students are invited to participate
+                    and demonstrate their problem-solving skills.
+                </p>
+            </li>
+        </ul>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset id="papers" style="
+        width: 60vw;
+        min-height: 60vh;
+        padding: 20px;
+        border-radius: 20px;
+        background-color: lightblue;
+        font-size: 20px;
+    ">
+
+        <legend style="
+            background-color: bisque;
+            padding: 10px 40px;
+            border-radius: 10px;
+            font-size: 30px;
+            text-align: center;
+        ">Research Papers</legend>
+
+        <h2>Research & Publications</h2>
+
+        <ul>
+            <li>
+                <strong>Wireless Communication Technology</strong>
+                <p style="text-align: justify;">
+                    Research on advanced wireless communication
+                    technologies and improving data transmission
+                    efficiency in modern communication networks.
+                </p>
+                <p><strong>Research Area:</strong> Wireless Communication</p>
+            </li>
+
+            <li>
+                <strong>Artificial Intelligence in Signal Processing</strong>
+                <p style="text-align: justify;">
+                    Exploring the application of artificial
+                    intelligence and machine learning in digital
+                    signal processing systems.
+                </p>
+                <p><strong>Research Area:</strong> AI & Signal Processing</p>
+            </li>
+
+            <li>
+                <strong>5G and Next-Generation Networks</strong>
+                <p style="text-align: justify;">
+                    An overview of emerging 5G technologies,
+                    network optimization and future
+                    telecommunication systems.
+                </p>
+                <p><strong>Research Area:</strong> Telecommunication</p>
+            </li>
+
+            <li>
+                <strong>Internet of Things (IoT)</strong>
+                <p style="text-align: justify;">
+                    Investigating smart devices, sensor networks
+                    and IoT-based communication systems.
+                </p>
+                <p><strong>Research Area:</strong> IoT & Embedded Systems</p>
+            </li>
+        </ul>
+
+    </fieldset>
+    </section>
+
+    
+</div>
+</section>
+</body>
+</html>
